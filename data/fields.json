@@ -1,0 +1,7 @@
+{
+  "user_email": "customer.email",
+  "user_name": "customer.name",
+  "user_phone": "customer.phone",
+  "order_id": "id",
+  "order_date": "created_at"
+}
